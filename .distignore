@@ -1,0 +1,31 @@
+# Ficheiros do repositorio git que NON se suben ao SVN de WordPress.org.
+# Sintaxe de rsync --exclude-from (os patróns con / inicial son relativos á raíz do plugin).
+/.git
+/.github
+/.wordpress-org
+/.claude
+/.vscode
+/.idea
+/node_modules
+/tests
+/.gitignore
+/.gitattributes
+/.distignore
+/README.md
+/CLAUDE.md
+/CLAUDE_CODE_IMPLEMENTATION_GUIDE.md
+/composer.json
+/composer.lock
+/package.json
+/package-lock.json
+/phpcs.xml
+/phpcs.xml.dist
+/phpstan.neon
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Traducións: veñen de translate.wordpress.org, non se empaquetan
+/languages/*.po
+/languages/*.mo
